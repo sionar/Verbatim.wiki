@@ -5,6 +5,7 @@ Player Red and Blue and Host/Promoted Players
 
 
 Host and Promoted Players
+
 2. Choose the size of the deck (MAX 70 card deck. A deck of 70+ cards cannot be spawned)
 3. Choosing the Deck (drop down menu of decks?) (GetAllDecks) (GET request) (Decks with 50 cards or less shouldn't be in the drop down menu)
 Decks under 50 cards are hidden by default. A checkbox can be created in order to see all decks. 
